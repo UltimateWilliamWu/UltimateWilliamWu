@@ -1,52 +1,36 @@
-# 👋 Hi there, I'm William Wu
+# William Wu
 
-<h3 align="center">🌍 Language / 语言</h3>
-<p align="center">
-  <a href="./README.md"><b>English</b></a> | 
-  <a href="./README.zh-CN.md"><b>中文</b></a>
-</p>
+[**English**](./readme.md) · [简体中文](./README.zh-CN.md) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/tianxiong-wu-277954301/) · [Email](mailto:william-wu2001@outlook.com) · [All repositories](https://github.com/UltimateWilliamWu?tab=repositories)
 
-🎓 I'm currently a Master's student in **Artificial Intelligence** at **UNSW (University of New South Wales)**.  
-💻 I hold a Bachelor's degree in **Software Engineering** and have a strong foundation in programming and system design.
+**Financial data engineering · Quantitative development · AI engineering**
 
----
+I build Python tools to track economic releases, rank stocks and analyse sentiment in financial news. I studied software engineering before pursuing postgraduate work in AI at UNSW Sydney.
 
-## 🚀 About Me
+## Selected projects
 
-- 🔍 Passionate about **AI, Machine Learning**, and **Quantitative Trading**
-- 💹 Interested in applying ML models to financial markets and building automated trading strategies
-- 🧠 Constantly exploring technologies like **PyTorch**, **LightGBM**, **XGBoost**, and **Qlib**
-- 🛠️ Enjoy working on both backend systems and algorithm optimization in Python / C / Java
+### [Financial sentiment classification](https://github.com/UltimateWilliamWu/Financial-sentiment-classification) · 2026
 
----
+For this UNSW COMP6713 team project, I contributed to the [long-document training pipeline](https://github.com/UltimateWilliamWu/Financial-sentiment-classification/blob/main/src/longtext/train.py) and the [Gradio demo](https://github.com/UltimateWilliamWu/Financial-sentiment-classification/blob/main/src/longtext/demo.py). We kept identical texts in the same split to reduce data leakage. For long documents, we averaged class probabilities across overlapping chunks to produce one sentiment label per document.
 
-## 🧰 Tech Stack
+Our [team report](https://github.com/UltimateWilliamWu/Financial-sentiment-classification/blob/main/docs/final_report.md) compares classifiers for positive, neutral and negative sentiment. These are the test **Macro-F1** scores for the two fine-tuned models.
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+| Test set | DistilRoBERTa | FinBERT |
+| :--- | ---: | ---: |
+| [Short texts (609)](https://github.com/UltimateWilliamWu/Financial-sentiment-classification/blob/main/output/shorttext/figures/model_metrics_summary.csv) | **0.9191** | 0.8878 |
+| [Long documents (1,435)](https://github.com/UltimateWilliamWu/Financial-sentiment-classification/blob/main/output/longtext/figures/model_metrics_summary.csv) | 0.7090 | **0.7235** |
 
-### Frameworks & Tools
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-%23FFB300?style=for-the-badge)
-![Qlib](https://img.shields.io/badge/Qlib-%23009688?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### [TrendRadar](https://github.com/UltimateWilliamWu/TrendRadar) · Financial news dashboard
 
----
+I maintain a finance-focused version of [sansan0/TrendRadar](https://github.com/sansan0/TrendRadar). I added US Bureau of Labor Statistics [RSS feeds](https://github.com/UltimateWilliamWu/TrendRadar/blob/master/config/config.yaml) for CPI and PPI releases alongside Federal Reserve and SEC announcements.
 
-## 📈 GitHub Stats
+The [live dashboard](https://trend-radar-alpha-eight.vercel.app/) shows how many RSS items pass the three-day filter even when no keywords match. [GitHub Actions](https://github.com/UltimateWilliamWu/TrendRadar/blob/master/.github/workflows/crawler.yml) runs the pipeline on a schedule. I [excluded the archive](https://github.com/UltimateWilliamWu/TrendRadar/blob/master/.vercelignore) from Vercel deployments while keeping past reports in Git.
 
-![Tianxiong's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical)
+### [Personal_Qlib](https://github.com/UltimateWilliamWu/Personal_Qlib/tree/main/Personal_Strategy) · Stock ranking
 
----
+I use [Microsoft Qlib](https://github.com/microsoft/qlib) to study how models rank CSI 800 stocks. The [LightGBM experiment](https://github.com/UltimateWilliamWu/Personal_Qlib/blob/main/Personal_Strategy/MachineLearning/lgb_ranker.py) uses Alpha360 features and ranks stocks within each day by their five-day forward returns. The script moves each cutoff back five trading days to limit label overlap. Optuna tunes the model for NDCG@10. I use daily Rank IC to evaluate it on a later period.
 
-## 📫 Let's Connect
+In a separate [PyTorch Transformer experiment](https://github.com/UltimateWilliamWu/Personal_Qlib/blob/main/Personal_Strategy/Transformer/Transformer_Training.py), the model reads [20-day windows of Alpha158 features](https://github.com/UltimateWilliamWu/Personal_Qlib/blob/main/Personal_Strategy/Transformer/Transformer_DataProcessing.py). Each batch contains stocks whose windows end on the same trading day.
 
-Feel free to reach out or check out my projects!
+## GitHub stats
 
-- 🌐 [LinkedIn](https://www.linkedin.com/in/tianxiong-wu-277954301/)
-- 📧 Email: william-wu2001@outlook.com
+[![GitHub stats for UltimateWilliamWu](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=UltimateWilliamWu&theme=github_dark)](https://github.com/UltimateWilliamWu?tab=repositories)
