@@ -1,10 +1,27 @@
-<img align="right" width="26%" src="./orbit.svg" alt="">
+<img align="right" width="30%" src="./orbit.svg" alt="">
+
+<details name="william-wu-bio" lang="en" open>
+<summary>English</summary>
 
 ### Hi, I’m William
 
-I studied software engineering before specialising in AI at **UNSW Sydney**.<br>
-Now I build data tools for **quantitative research** with Python and SQL.
+I studied AI at **UNSW Sydney**. I write Python and SQL for **quant research**.
 
-When I read a headline, I often wonder how much of it is already priced in.
+If a backtest looks too good, I check the timestamps first.
 
-[LinkedIn](https://www.linkedin.com/in/tianxiong-wu-277954301/) &nbsp;·&nbsp; [Email](mailto:william-wu2001@outlook.com) &nbsp;·&nbsp; [简体中文](./README.zh-CN.md)
+<samp><a href="https://www.linkedin.com/in/tianxiong-wu-277954301/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:william-wu2001@outlook.com">Email</a></samp>
+
+</details>
+
+<details name="william-wu-bio" lang="zh-CN">
+<summary>简体中文</summary>
+
+### 你好，我是 William
+
+我在**新南威尔士大学**学过人工智能，现在用 Python 和 SQL 做**量化研究**。
+
+回测结果好得离谱？我先查时间戳。
+
+<samp><a href="https://www.linkedin.com/in/tianxiong-wu-277954301/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:william-wu2001@outlook.com">邮箱</a></samp>
+
+</details>
