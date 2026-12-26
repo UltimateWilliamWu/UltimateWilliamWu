@@ -1,4 +1,4 @@
-<img align="right" width="30%" src="./orbit.svg" alt="">
+<img align="right" width="30%" src="./orbit.svg?v=2" alt="">
 
 <details name="william-wu-bio" lang="zh-CN" open>
 <summary>简体中文</summary>
