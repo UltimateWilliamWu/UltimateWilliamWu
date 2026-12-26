@@ -1,10 +1,27 @@
-<img align="right" width="26%" src="./orbit.svg" alt="">
+<img align="right" width="30%" src="./orbit.svg" alt="">
+
+<details name="william-wu-bio" lang="zh-CN" open>
+<summary>简体中文</summary>
 
 ### 你好，我是 William
 
-我本科读的是软件工程，后来在**新南威尔士大学**学习人工智能。<br>
-现在主要用 Python 和 SQL 处理金融数据，做**量化研究**。
+我在**新南威尔士大学**学过人工智能，现在用 Python 和 SQL 做**量化研究**。
 
-看到财经新闻时，我常会想，这些信息有多少已经反映在股价里了？
+回测结果好得离谱？我先查时间戳。
 
-[LinkedIn](https://www.linkedin.com/in/tianxiong-wu-277954301/) &nbsp;·&nbsp; [邮箱](mailto:william-wu2001@outlook.com) &nbsp;·&nbsp; [English](./readme.md)
+<samp><a href="https://www.linkedin.com/in/tianxiong-wu-277954301/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:william-wu2001@outlook.com">邮箱</a></samp>
+
+</details>
+
+<details name="william-wu-bio" lang="en">
+<summary>English</summary>
+
+### Hi, I’m William
+
+I studied AI at **UNSW Sydney**. I write Python and SQL for **quant research**.
+
+If a backtest looks too good, I check the timestamps first.
+
+<samp><a href="https://www.linkedin.com/in/tianxiong-wu-277954301/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:william-wu2001@outlook.com">Email</a></samp>
+
+</details>
